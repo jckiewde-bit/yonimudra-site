@@ -27,7 +27,7 @@ export default function AboutPage() {
 
         <ul className="pt-2 space-y-1 text-sm text-charcoal">
           <li>· Seattle in-person; telehealth across Washington.</li>
-          <li>· Counseling opens once my Washington associate license is issued. I will practice under an approved supervisor.</li>
+          <li>· I applied for my Washington associate license in December 2026. Counseling opens once it is issued. I will practice under an approved supervisor.</li>
           <li>· Coaching is separate from counseling and does not treat mental health conditions.</li>
           <li>· Private pay. I give superbills on request.</li>
         </ul>
