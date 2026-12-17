@@ -3,6 +3,7 @@
 export const site = {
   brand: "Yoni Mudra",
   longName: "Yoni Mudra Creative Arts Counseling & Coaching",
+  legalName: "Yoni Mudra PLLC",
   tagline: "Creative arts therapy for the people words keep failing.",
   locationShort: "Seattle, WA",
   serviceArea: "in person in Seattle and via telehealth across Washington",

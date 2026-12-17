@@ -84,7 +84,7 @@ function Footer() {
         </div>
       </div>
       <div className="border-t border-line text-xs text-charcoal/70 px-5 sm:px-8 py-4 max-w-6xl mx-auto">
-        © {new Date().getFullYear()} {site.longName}
+        © {new Date().getFullYear()} {site.legalName}
       </div>
     </footer>
   );
