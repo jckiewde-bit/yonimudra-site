@@ -67,10 +67,12 @@ function Footer() {
           <div className="font-medium text-ink mb-2">Legal</div>
           <p>
             {site.clinician.name}, {site.clinician.credentials}
-            {site.clinician.licenseNumber ? ` (WA ${site.clinician.licenseNumber})` : " [WA license number pending]"}.
-            {sup.name
-              ? ` She practices counseling under the supervision of ${sup.name}, ${sup.credentials}${sup.licenseNumber ? ` (${sup.state} ${sup.licenseNumber})` : ""}.`
-              : " She practices counseling under an approved supervisor. [Supervisor name pending]"}
+            {site.clinician.counselingOpen && site.clinician.licenseNumber ? ` (WA ${site.clinician.licenseNumber})` : ""}.
+            {site.clinician.counselingOpen
+              ? sup.name
+                ? ` She practices counseling under the supervision of ${sup.name}, ${sup.credentials}${sup.licenseNumber ? ` (${sup.state} ${sup.licenseNumber})` : ""}.`
+                : " She practices counseling under an approved supervisor."
+              : " Counseling opens once her Washington associate license is issued. Coaching is not therapy."}
           </p>
           <p className="mt-1">In a mental health crisis, call or text 988.</p>
           <ul className="mt-2 space-y-1">

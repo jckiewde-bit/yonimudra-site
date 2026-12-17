@@ -15,8 +15,8 @@ export default function ServicesPage() {
       </p>
 
       <div className="mt-10 grid gap-5 lg:grid-cols-2">
-        <Card kind="Counseling" tag="Clinical · LMHCA under supervision"
-          lede="Counseling for trauma, depression, anxiety and grief. We use art and role play alongside talk."
+        <Card kind="Counseling" tag="Clinical · opens after licensure"
+          lede="Counseling for trauma, depression, anxiety and grief, with art and role play alongside talk. It opens once my Washington associate license is issued."
           fit="If you want treatment." />
         <Card kind="Coaching" tag="Growth · not therapy"
           lede="Creative coaching for life changes and creative blocks. Coaching does not diagnose or treat mental health conditions."

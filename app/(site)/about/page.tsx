@@ -16,7 +16,7 @@ export default function AboutPage() {
 
       <div className="mt-8 space-y-5 text-charcoal leading-relaxed">
         <p>
-          I am a Licensed Mental Health Counselor Associate (LMHCA) in Washington. I trained in art therapy and drama therapy at Antioch University Seattle. I also coach.
+          I hold a master&apos;s in clinical mental health counseling from Antioch University Seattle, with training in art therapy and drama therapy. I also coach.
         </p>
         <p>
           I served in the Marine Corps and spent eleven years as a recruiter. I know what high-functioning camouflage looks like from the inside.
@@ -27,7 +27,7 @@ export default function AboutPage() {
 
         <ul className="pt-2 space-y-1 text-sm text-charcoal">
           <li>· Seattle in-person; telehealth across Washington.</li>
-          <li>· I practice counseling under the supervision of an approved supervisor.</li>
+          <li>· Counseling opens once my Washington associate license is issued. I will practice under an approved supervisor.</li>
           <li>· Coaching is separate from counseling and does not treat mental health conditions.</li>
           <li>· Private pay. I give superbills on request.</li>
         </ul>

@@ -1,4 +1,4 @@
-> **Status, Dec 17 2026 (branch `finish-site-copy`):** Jacqueline is now an LMHCA, not a graduate student. The site says LMHCA and discloses work under an approved supervisor (WAC 246-809-710). Still needed before launch: her WA LMHCA number, current supervisor name, credentials and license number, fee amounts, Psychology Today URL (`lib/site.ts`), a working hello@yonimudrahealing.com inbox, and the yonimudrahealing.com DNS pointed back at Netlify (it shows a Namecheap parking page today).
+> **Status, Dec 17 2026 (branch `finish-site-copy`):** Jacqueline has graduated and does not hold a WA license yet. The site shows "MA", claims no license, and says counseling opens once her associate license is issued (`counselingOpen: false` in `lib/site.ts`). Do not launch counseling until the LMHCA is issued; then set credentials, license number, supervisor and `counselingOpen`. Also needed: fee amounts, Psychology Today URL, a working hello@yonimudrahealing.com inbox, and the domain DNS pointed back at Netlify (it shows a Namecheap parking page today).
 
 # Yoni Mudra — master handoff
 

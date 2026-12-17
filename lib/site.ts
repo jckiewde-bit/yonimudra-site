@@ -9,14 +9,17 @@ export const site = {
   serviceArea: "in person in Seattle and via telehealth across Washington",
   clinician: {
     name: "Jacqueline Wade",
-    credentials: "LMHCA",
-    // Jacqueline fills in her own WA LMHCA number before launch.
+    credentials: "MA",
+    // Jacqueline has graduated and does not hold a WA license yet (Dec 2026).
+    // When her LMHCA is issued: set credentials to "LMHCA", add the number
+    // here, fill in the supervisor below, and set counselingOpen to true.
     licenseNumber: null as string | null,
+    counselingOpen: false,
     pronouns: "she/her",
     bookingUrl: "/book",
   },
-  // WAC 246-809-710: an LMHCA tells clients she works under an approved
-  // supervisor. Jacqueline fills in her current supervisor before launch.
+  // WAC 246-809-710: once licensed, an LMHCA tells clients she works under
+  // an approved supervisor. Fill in when her license is issued.
   supervisor: {
     name: null as string | null,
     credentials: null as string | null,

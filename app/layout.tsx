@@ -28,7 +28,7 @@ const display = Fredoka({
 export const metadata: Metadata = {
   title: { default: site.longName, template: `%s · ${site.brand}` },
   description:
-    "Creative arts counseling and coaching with Jacqueline Wade, LMHCA. In person in Seattle and by telehealth across Washington.",
+    "Creative arts coaching with Jacqueline Wade, MA. Counseling opens once her Washington associate license is issued.",
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   ),
