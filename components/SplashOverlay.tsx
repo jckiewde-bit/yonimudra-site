@@ -26,7 +26,7 @@ export function SplashOverlay() {
       {open && (
         <motion.div
           className="fixed inset-0 z-50 flex items-center justify-center overflow-hidden"
-          style={{ backgroundColor: "#ff66c4" }}
+          style={{ backgroundColor: "#3A1020" }}
           initial={false}
           exit={reduce
             ? { opacity: 0 }
@@ -40,8 +40,8 @@ export function SplashOverlay() {
             transition={{ duration: reduce ? 0 : 1.2, ease: [0.22, 1, 0.36, 1], delay: 0.1 }}
           >
             <motion.img
-              src="/brand/logo.png"
-              alt="Yoni Mudra — Creative Art Therapy & Coaching"
+              src="/brand/logo.svg"
+              alt="Yoni Mudra"
               className="w-[min(85vw,560px)] h-auto"
               initial={reduce ? { scale: 1 } : { scale: 0.96 }}
               animate={reduce
@@ -54,7 +54,7 @@ export function SplashOverlay() {
             <motion.button
               type="button"
               onClick={dismiss}
-              className="rounded-full bg-black text-white px-10 py-3 text-sm tracking-[0.35em] uppercase font-medium hover:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-black/40 transition-colors"
+              className="rounded-full bg-[#F2683C] text-[#3A1020] px-10 py-3 text-sm tracking-[0.35em] uppercase font-medium hover:bg-[#FCEAE3] focus:outline-none focus:ring-2 focus:ring-[#FCEAE3]/60 transition-colors"
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.0, duration: 0.8 }}

@@ -1,3 +1,5 @@
+> **Status, Dec 17 2026 (branch `finish-site-copy`):** Jacqueline is now an LMHCA, not a graduate student. The site says LMHCA and discloses work under an approved supervisor (WAC 246-809-710). Still needed before launch: her WA LMHCA number, current supervisor name, credentials and license number, fee amounts, Psychology Today URL (`lib/site.ts`), a working hello@yonimudrahealing.com inbox, and the yonimudrahealing.com DNS pointed back at Netlify (it shows a Namecheap parking page today).
+
 # Yoni Mudra — master handoff
 
 **You are an agent picking up Jacqueline Wade's Yoni Mudra marketing-site project.**

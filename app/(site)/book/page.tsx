@@ -29,6 +29,15 @@ export default function BookPage() {
           </div>
         )}
       </div>
+
+      {site.psychologyTodayUrl && (
+        <p className="mt-8 text-sm text-charcoal">
+          Want to know more first? Read my{" "}
+          <a className="underline" href={site.psychologyTodayUrl} target="_blank" rel="noopener noreferrer">
+            Psychology Today profile
+          </a>.
+        </p>
+      )}
     </div>
   );
 }

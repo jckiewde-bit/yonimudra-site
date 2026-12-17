@@ -9,7 +9,7 @@ export default function ContactPage() {
     <div className="mx-auto max-w-xl px-5 sm:px-8 py-16">
       <h1 className="font-display text-4xl sm:text-5xl text-ink">Contact</h1>
 
-      <p className="mt-6 text-charcoal">Fastest way to reach me is the booking form.</p>
+      <p className="mt-6 text-charcoal">The booking form reaches me fastest.</p>
 
       <div className="mt-6 flex flex-wrap gap-3">
         <Link href="/book"
@@ -23,7 +23,7 @@ export default function ContactPage() {
       </div>
 
       <p className="mt-10 text-sm text-charcoal leading-relaxed">
-        Mental-health emergency: call or text <strong>988</strong>. This line is not monitored 24/7.
+        I do not offer crisis services. In a mental health crisis, call or text <strong>988</strong>. In an emergency, call <strong>911</strong>.
       </p>
     </div>
   );

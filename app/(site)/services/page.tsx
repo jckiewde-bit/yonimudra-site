@@ -11,15 +11,15 @@ export default function ServicesPage() {
     <div className="mx-auto max-w-5xl px-5 sm:px-8 py-16">
       <h1 className="font-display text-4xl sm:text-5xl text-ink">Two kinds of work.</h1>
       <p className="mt-4 text-charcoal max-w-2xl">
-        They rhyme. They&apos;re different. Here&apos;s how to pick.
+        They connect, but they differ. This helps you pick.
       </p>
 
       <div className="mt-10 grid gap-5 lg:grid-cols-2">
-        <Card kind="Counseling" tag="Clinical · under supervision"
-          lede="Psychotherapy for trauma, depression, anxiety, grief, spiritual crisis."
+        <Card kind="Counseling" tag="Clinical · LMHCA under supervision"
+          lede="Counseling for trauma, depression, anxiety and grief. We use art and role play alongside talk."
           fit="If you want treatment." />
-        <Card kind="Coaching" tag="Growth · independent"
-          lede="Creative-arts coaching for transitions, creative blocks, reinvention."
+        <Card kind="Coaching" tag="Growth · not therapy"
+          lede="Creative coaching for life changes and creative blocks. Coaching does not diagnose or treat mental health conditions."
           fit="If you want a structured container for change." />
       </div>
 

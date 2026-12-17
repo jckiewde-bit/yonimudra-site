@@ -125,7 +125,7 @@ export function IntakeForm({ endpoint, therapistId }: Props) {
         options={[
           ["counseling", "Counseling (therapy for a mental-health concern)"],
           ["coaching", "Coaching (growth, transition, creative work)"],
-          ["either", "Either — I'd like your read"],
+          ["either", "Not sure yet. I'd like your read."],
           ["unsure", "I'm not sure yet"],
         ]}
       />
@@ -134,7 +134,7 @@ export function IntakeForm({ endpoint, therapistId }: Props) {
         label="What's bringing you in? (optional)"
         name="presenting_concern"
         rows={5}
-        placeholder="A sentence or a paragraph — as much or as little as you want. You won't be graded."
+        placeholder="A sentence or a paragraph. Share as much or as little as you want."
       />
 
       <fieldset className="grid gap-3 sm:grid-cols-2">
@@ -180,7 +180,7 @@ export function IntakeForm({ endpoint, therapistId }: Props) {
         disabled={status === "submitting"}
         className="inline-flex items-center rounded-full bg-sage text-cream px-7 py-3 text-base font-medium hover:bg-sage-ink transition-colors shadow-[var(--shadow-soft)] disabled:opacity-60"
       >
-        {status === "submitting" ? "Sending…" : "Send — let's talk"}
+        {status === "submitting" ? "Sending…" : "Send"}
       </button>
 
       <p className="text-xs text-charcoal/70">
