@@ -16,20 +16,20 @@ export default function AboutPage() {
 
       <div className="mt-8 space-y-5 text-charcoal leading-relaxed">
         <p>
-          Creative-arts clinician and coach. Art therapy, drama therapy, depth-psychological work.
+          I hold a master&apos;s in clinical mental health counseling from Antioch University Seattle, with training in art therapy and drama therapy. I also coach.
         </p>
         <p>
-          Before this — four years in the Marines, eleven as a recruiter. I know what high-functioning camouflage looks like from the inside.
+          I served in the Marine Corps and spent eleven years as a recruiter. I know what high-functioning camouflage looks like from the inside.
         </p>
         <p>
-          I work with people whose inner lives have more to say than words can hold. Paint, clay, story, movement — whatever serves you.
+          I work with people whose inner lives have more to say than words can hold. We use paint, clay or story. You pick what fits.
         </p>
 
         <ul className="pt-2 space-y-1 text-sm text-charcoal">
           <li>· Seattle in-person; telehealth across Washington.</li>
-          <li>· Counseling under clinical supervision.</li>
-          <li>· Coaching offered independently.</li>
-          <li>· Private-pay; superbills available.</li>
+          <li>· Counseling opens once my Washington associate license is issued. I will practice under an approved supervisor.</li>
+          <li>· Coaching is separate from counseling and does not treat mental health conditions.</li>
+          <li>· Private pay. I give superbills on request.</li>
         </ul>
       </div>
 
@@ -40,6 +40,16 @@ export default function AboutPage() {
         >
           Book a free 15-min consult
         </Link>
+        {site.psychologyTodayUrl && (
+          <a
+            href={site.psychologyTodayUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="ml-3 inline-flex items-center rounded-full border border-sage/60 text-sage-ink px-6 py-3 hover:bg-sage/10"
+          >
+            View my Psychology Today profile
+          </a>
+        )}
       </div>
     </article>
   );

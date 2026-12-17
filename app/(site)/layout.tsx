@@ -67,15 +67,26 @@ function Footer() {
           <div className="font-medium text-ink mb-2">Legal</div>
           <p>
             {site.clinician.name}, {site.clinician.credentials}
-            {sup.name
-              ? ` — counseling under supervision of ${sup.name}, ${sup.credentials}${sup.licenseNumber ? ` (${sup.state} #${sup.licenseNumber})` : ""}.`
-              : " — [supervisor disclosure pending]"}
+            {site.clinician.counselingOpen && site.clinician.licenseNumber ? ` (WA ${site.clinician.licenseNumber})` : ""}.
+            {site.clinician.counselingOpen
+              ? sup.name
+                ? ` She practices counseling under the supervision of ${sup.name}, ${sup.credentials}${sup.licenseNumber ? ` (${sup.state} ${sup.licenseNumber})` : ""}.`
+                : " She practices counseling under an approved supervisor."
+              : " Counseling opens once her Washington associate license is issued. Coaching is not therapy."}
           </p>
-          <p className="mt-1">Mental-health emergency: call or text 988.</p>
+          <p className="mt-1">In a mental health crisis, call or text 988.</p>
+          <ul className="mt-2 space-y-1">
+            <li><Link href="/fees#good-faith-estimate" className="hover:text-sage-ink">Good Faith Estimate</Link></li>
+            <li><Link href="/privacy" className="hover:text-sage-ink">Privacy</Link></li>
+            <li><Link href="/contact" className="hover:text-sage-ink">Contact</Link></li>
+            {site.psychologyTodayUrl && (
+              <li><a href={site.psychologyTodayUrl} target="_blank" rel="noopener noreferrer" className="hover:text-sage-ink">Psychology Today</a></li>
+            )}
+          </ul>
         </div>
       </div>
       <div className="border-t border-line text-xs text-charcoal/70 px-5 sm:px-8 py-4 max-w-6xl mx-auto">
-        © {new Date().getFullYear()} {site.longName}
+        © {new Date().getFullYear()} {site.legalName}
       </div>
     </footer>
   );

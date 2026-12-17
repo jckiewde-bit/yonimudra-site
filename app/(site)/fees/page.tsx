@@ -17,8 +17,36 @@ export default function FeesPage() {
       </dl>
 
       <p className="mt-8 text-sm text-charcoal leading-relaxed">
-        Sliding-scale spots available. If fee is a barrier, say so at consult.
+        I hold some sliding scale spots. If the fee is a barrier, tell me at your consult.
       </p>
+
+      <section id="good-faith-estimate" className="mt-12 rounded-2xl border border-line bg-white p-6 scroll-mt-24">
+        <h2 className="font-display text-2xl text-ink">Your right to a Good Faith Estimate</h2>
+        <div className="mt-4 space-y-3 text-sm text-charcoal leading-relaxed">
+          <p>
+            Federal law gives you the right to a Good Faith Estimate of what your care will cost.
+            This applies if you do not have insurance or you choose not to use it.
+          </p>
+          <p>
+            The estimate covers the total expected cost of the services you schedule with me.
+            You can ask for one at any time, including before you schedule.
+          </p>
+          <p>
+            When you schedule at least 3 business days ahead, I give you the estimate in writing
+            within 1 business day. When you schedule at least 10 business days ahead, I give it to
+            you within 3 business days.
+          </p>
+          <p>
+            If your bill comes in at least $400 more than your estimate, you can dispute the bill.
+            Keep a copy of your estimate.
+          </p>
+          <p>
+            To learn more, visit{" "}
+            <a className="underline" href="https://www.cms.gov/nosurprises/consumers">www.cms.gov/nosurprises/consumers</a>{" "}
+            or call 1-800-985-3059.
+          </p>
+        </div>
+      </section>
 
       <div className="mt-10">
         <Link href="/book"

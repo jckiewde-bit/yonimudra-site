@@ -1,3 +1,5 @@
+> **Status, Dec 17 2026 (branch `finish-site-copy`):** Jacqueline has graduated and does not hold a WA license yet. The site shows "MA", claims no license, and says counseling opens once her associate license is issued (`counselingOpen: false` in `lib/site.ts`). Do not launch counseling until the LMHCA is issued; then set credentials, license number, supervisor and `counselingOpen`. Also needed: fee amounts, Psychology Today URL, a working hello@yonimudrahealing.com inbox, and the domain DNS pointed back at Netlify (it shows a Namecheap parking page today).
+
 # Yoni Mudra — master handoff
 
 **You are an agent picking up Jacqueline Wade's Yoni Mudra marketing-site project.**

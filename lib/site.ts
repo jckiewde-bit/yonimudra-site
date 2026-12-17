@@ -3,18 +3,23 @@
 export const site = {
   brand: "Yoni Mudra",
   longName: "Yoni Mudra Creative Arts Counseling & Coaching",
+  legalName: "Yoni Mudra PLLC",
   tagline: "Creative arts therapy for the people words keep failing.",
   locationShort: "Seattle, WA",
   serviceArea: "in person in Seattle and via telehealth across Washington",
   clinician: {
     name: "Jacqueline Wade",
     credentials: "MA",
+    // Jacqueline has graduated and does not hold a WA license yet (Dec 2026).
+    // When her LMHCA is issued: set credentials to "LMHCA", add the number
+    // here, fill in the supervisor below, and set counselingOpen to true.
+    licenseNumber: null as string | null,
+    counselingOpen: false,
     pronouns: "she/her",
     bookingUrl: "/book",
   },
-  // Legally-required disclosure for pre-licensed counselors in WA. Filled in
-  // before launch by Jacqueline; until then the site's Counseling pages render
-  // with a "scheduling paused" banner.
+  // WAC 246-809-710: once licensed, an LMHCA tells clients she works under
+  // an approved supervisor. Fill in when her license is issued.
   supervisor: {
     name: null as string | null,
     credentials: null as string | null,
@@ -25,14 +30,16 @@ export const site = {
     email: "hello@yonimudrahealing.com",
     phone: null as string | null,
   },
-  // Psychology Today listing — this is where PT's "Website" button points
-  // back to. Update once the PT profile is live.
+  // PLACEHOLDER: paste Jacqueline's Psychology Today profile URL here once
+  // her listing is live. The About, Book and footer links appear only when
+  // this is set. Her PT profile's Website button should point to
+  // https://yonimudrahealing.com/book so prospects land on the consult form.
   psychologyTodayUrl: null as string | null,
 };
 
 export const fees = {
-  counselingRange: "Sliding scale available — request fee sheet at consult.",
-  coachingRange: "Sliding scale available — request fee sheet at consult.",
+  counselingRange: "Fee shared at your free consult. Sliding scale spots open.",
+  coachingRange: "Fee shared at your free consult. Sliding scale spots open.",
   insuranceStance:
     "Private pay. Superbills provided on request for out-of-network reimbursement.",
   consultNote: "First 15-minute consult is free.",
