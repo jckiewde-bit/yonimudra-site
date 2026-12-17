@@ -11,7 +11,7 @@ export default function FeesPage() {
 
       <dl className="mt-8 divide-y divide-line border-y border-line">
         <Row label="15-min consult">Free.</Row>
-        <Row label="Counseling (60 min)">{fees.counselingRange}</Row>
+        <Row label="Counseling (60 min)">Opens once my Washington associate license is issued.</Row>
         <Row label="Coaching (60 min)">{fees.coachingRange}</Row>
         <Row label="Insurance">{fees.insuranceStance}</Row>
       </dl>

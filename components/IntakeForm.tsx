@@ -123,7 +123,7 @@ export function IntakeForm({ endpoint, therapistId }: Props) {
         defaultValue="unsure"
         helper="Not sure yet is a valid answer. We'll talk about fit on the consult."
         options={[
-          ["counseling", "Counseling (therapy for a mental-health concern)"],
+          ["counseling", "Counseling (waitlist until my license is issued)"],
           ["coaching", "Coaching (growth, transition, creative work)"],
           ["either", "Not sure yet. I'd like your read."],
           ["unsure", "I'm not sure yet"],
